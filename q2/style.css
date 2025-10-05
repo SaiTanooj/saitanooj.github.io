@@ -1,0 +1,214 @@
+body {
+    font-family: 'Quicksand', Arial, sans-serif;
+    font-size: 20px;
+    color: #333;
+    background: #faf9f6;
+    margin: 0;
+    padding: 0;
+}
+h1, h3 {
+    margin: 5px 0 10px 0;
+    font-weight: 600;
+}
+h1 {
+    font-size: 2.4em;
+    letter-spacing: 1px;
+    color: #205080;
+}
+h3 {
+    font-size: 1.3em;
+    font-weight: 400;
+}
+a {
+    color: #2364aa;
+    text-decoration: underline;
+    transition: color 0.2s;
+}
+a:hover {
+    color: #124177;
+}
+hr {
+    border: 0;
+    border-top: 2px solid #d4d4d4;
+    margin: 18px 0;
+}
+table {
+    font-family: 'Quicksand', Arial, sans-serif;
+    font-size: 1em;
+    color: #333;
+    border-collapse: collapse;
+    width: 100%;
+    margin: 24px 0;
+    background: #fff;
+    box-shadow: 0 2px 14px rgba(30,40,90,0.07);
+}
+table[align="center"] {
+    width: 90%;
+    margin: 18px auto;
+}
+
+th, td {
+    padding: 14px 18px;
+    border: 1px solid #e0e0e0;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* Tall headers */
+th {
+    background: #eaeaea;
+    color: #1d3557;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Zebra striping for rows (including light-text-row) */
+tr:nth-child(even):not(.light-text-row) { background: #f2f6fa; }
+tr.light-text-row {
+    color: #919191 !important;
+    background: #fafbfc !important;
+}
+
+/* Lesson Schedule Cancelled - show as strikethrough and light red */
+tr .light-text-row s {
+    color: #be3d3d;
+}
+
+/* Navigation bar links styling */
+td > a, .navbar a {
+    font-weight: bold;
+    margin: 0 6px;
+    color: #2364aa;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+}
+
+td > a:hover, .navbar a:hover {
+    border-bottom: 2px solid #2364aa;
+    color: #124177;
+}
+
+/* Section titles and separators */
+b[id] {
+    color: #14314c;
+    font-size: 24px;
+    display: inline-block;
+    margin-top: 18px;
+    border-left: 4px solid #2364aa;
+    padding-left: 8px;
+}
+
+ul {
+    padding-left: 32px;
+    margin: 10px 0 14px 0;
+}
+ul li {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+li b {
+    color: #1c435a;
+}
+td[align="left"] p {
+    margin: 0 0 8px 0;
+}
+
+/* Rubric, Schedule, Grading, Activity, Staff tables */
+table[border="1"] th,
+table[border="1"] td {
+    border: 1.2px solid #adb5bd;
+    text-align: center;
+    padding: 8px 14px;
+}
+table[border="1"] {
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 1px 7px 0 rgba(30,40,90,0.04);
+}
+table[border="1"] tr th {
+    background-color: #cce3f6;
+}
+table[border="1"] tr.light-text-row td,
+table[border="1"] tr.light-text-row th {
+    color: #919191 !important;
+    background: #f8fbff;
+}
+
+table[border="1"] tr td[colspan] {
+    background: #eaf3fb !important;
+    color: #15539e;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* Extra-wide or small tables handled by overflow */
+table, .scroll-table {
+    overflow-x: auto;
+    display: block;
+}
+
+s {
+    color: #be3d3d !important;
+    text-decoration: line-through !important;
+    font-style: italic;
+}
+sup, sub {
+    font-size: smaller;
+}
+.light-text-row {
+    color: #ADADAD !important;
+    background: #fbfbfc !important;
+}
+
+#txt {
+    font-family: Quicksand, Arial, sans-serif;
+    font-size: 1.2em;
+    text-align: center;
+    color: #4074b2;
+    margin-top: 10px;
+}
+#home {
+    font-size: 2.1em;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+@media (max-width: 1300px) {
+    table[align="center"], table[border="1"] {
+        width: 98% !important;
+        font-size: 0.92em;
+    }
+}
+@media (max-width: 850px) {
+    body {
+        font-size: 17px !important;
+    }
+    table[align="center"] {
+        width: 100% !important;
+        font-size: 0.87em;
+    }
+    th, td {
+        padding: 7px 8px !important;
+        font-size: 0.96em !important;
+    }
+    h1, h3 { font-size: 1.18em !important; }
+}
+
+.code, pre, code {
+    font-family: "Fira Mono", "Consolas", "Menlo", "Roboto Mono", monospace !important;
+    font-size: 0.96em !important;
+    color: #1953f4 !important;
+    background: #f3f9fa !important;
+    padding: 2px 7px;
+    border-radius: 3px;
+    overflow-x: auto;
+}
+::-webkit-scrollbar-thumb { background: #dde8f7; border-radius: 8px; }
+::-webkit-scrollbar { height: 7px; width: 7px; background: #f5fafd; }
+
+/* Responsive image and embed if ever used */
+img, embed, iframe {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin: 12px 0;
+}
